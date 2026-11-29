@@ -50,7 +50,7 @@
     "links": [
       {
         "rel": "self",
-        "href": "https://dadosabertos.camara.leg.br/api/v2/deputados/62881?formato=json"
+        "href": "https://dadosabertos.camara.leg.br/api/v2/deputados/62881"
       }
     ]
   },
@@ -10075,5 +10075,5 @@
       "data": "2023-11-21T22:09:28"
     }
   ],
-  "atualizado_em": "2026-11-28T15:15:03.782Z"
+  "atualizado_em": "2026-11-29T15:17:09.636Z"
 }
