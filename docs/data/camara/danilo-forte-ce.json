@@ -56,6 +56,16 @@
   },
   "proposicoes_autoria": [
     {
+      "id": 2660726,
+      "siglaTipo": "PRLP",
+      "numero": 1,
+      "ano": 0,
+      "ementa": "Dispõe sobre a possibilidade dos fundos constitucionais de que trata o art. 159, inciso I, alínea c da Constituição Federal, e do Fundo de Desenvolvimento do Nordeste (FDNE), instituído pela Medida Provisória 2.156-5, de 24 de agosto de 2001, oferecerem garantias a operações de crédito voltadas à execução de projetos estruturantes.",
+      "situacao": null,
+      "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2660726",
+      "temas": []
+    },
+    {
       "id": 2654964,
       "siglaTipo": "REL",
       "numero": 2,
@@ -10075,5 +10085,5 @@
       "data": "2023-11-21T22:09:28"
     }
   ],
-  "atualizado_em": "2026-11-30T18:43:24.213Z"
+  "atualizado_em": "2026-12-02T01:38:29.571Z"
 }
