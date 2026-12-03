@@ -56,6 +56,16 @@
   },
   "proposicoes_autoria": [
     {
+      "id": 2660910,
+      "siglaTipo": "REQ",
+      "numero": 4581,
+      "ano": 2026,
+      "ementa": "Requer a retirada de tramitação do Projeto de Lei nº 6.007, de 2026, por duplicidade.",
+      "situacao": null,
+      "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2660910",
+      "temas": []
+    },
+    {
       "id": 2660553,
       "siglaTipo": "EMR",
       "numero": 3,
@@ -103,7 +113,9 @@
       "ementa": "Veda o transporte de Ministros do Supremo Tribunal Federal em aeronaves das Forças Armadas, ressalvadas as hipóteses que especifica, e dispõe sobre o ressarcimento dos custos do transporte irregular.",
       "situacao": null,
       "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2660488",
-      "temas": []
+      "temas": [
+        "saude"
+      ]
     },
     {
       "id": 2660454,
@@ -23587,5 +23599,5 @@
       "data": "2023-10-31T20:14:00"
     }
   ],
-  "atualizado_em": "2026-12-02T01:38:29.015Z"
+  "atualizado_em": "2026-12-03T06:36:30.043Z"
 }

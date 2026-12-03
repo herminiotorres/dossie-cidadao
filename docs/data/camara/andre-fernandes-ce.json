@@ -57,6 +57,19 @@
   },
   "proposicoes_autoria": [
     {
+      "id": 2660923,
+      "siglaTipo": "RIC",
+      "numero": 3102,
+      "ano": 2026,
+      "ementa": "Requer informações ao Ministério do Meio Ambiente e Mudança do Clima acerca das diretrizes e medidas previstas no Plano Clima relacionadas à redução do rebanho bovino, à diminuição do consumo de carne e ao incentivo à substituição de proteínas de origem animal por insetos e vegetais na alimentação da população brasileira.",
+      "situacao": null,
+      "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2660923",
+      "temas": [
+        "meio_ambiente",
+        "economia"
+      ]
+    },
+    {
       "id": 2659613,
       "siglaTipo": "REQ",
       "numero": 4529,
@@ -11293,5 +11306,5 @@
       "data": "2023-10-31T20:16:37"
     }
   ],
-  "atualizado_em": "2026-12-02T01:38:29.302Z"
+  "atualizado_em": "2026-12-03T06:36:30.326Z"
 }

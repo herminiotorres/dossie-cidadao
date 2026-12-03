@@ -56,6 +56,26 @@
   },
   "proposicoes_autoria": [
     {
+      "id": 2661287,
+      "siglaTipo": "PRLP",
+      "numero": 2,
+      "ano": 0,
+      "ementa": "Revoga dispositivo da Lei nº 10.848, de 15 de março de 2004.",
+      "situacao": null,
+      "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2661287",
+      "temas": []
+    },
+    {
+      "id": 2661281,
+      "siglaTipo": "PRLP",
+      "numero": 1,
+      "ano": 0,
+      "ementa": "Revoga dispositivo da Lei nº 10.848, de 15 de março de 2004.",
+      "situacao": null,
+      "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2661281",
+      "temas": []
+    },
+    {
       "id": 2660726,
       "siglaTipo": "PRLP",
       "numero": 1,
@@ -10085,5 +10105,5 @@
       "data": "2023-11-21T22:09:28"
     }
   ],
-  "atualizado_em": "2026-12-02T01:38:29.571Z"
+  "atualizado_em": "2026-12-03T06:36:30.611Z"
 }
