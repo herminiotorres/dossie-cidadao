@@ -50,7 +50,7 @@
     "links": [
       {
         "rel": "self",
-        "href": "https://dadosabertos.camara.leg.br/api/v2/deputados/62881?formato=json"
+        "href": "https://dadosabertos.camara.leg.br/api/v2/deputados/62881"
       }
     ]
   },
@@ -6145,6 +6145,16 @@
       "data": "2026-03-10T20:03:47"
     },
     {
+      "idVotacao": "2458742-130",
+      "voto": "Sim",
+      "data": "2026-12-04T11:25:45"
+    },
+    {
+      "idVotacao": "2458742-137",
+      "voto": "Sim",
+      "data": "2026-12-04T11:59:57"
+    },
+    {
       "idVotacao": "2462004-30",
       "voto": "Não",
       "data": "2026-03-03T17:09:35"
@@ -10140,5 +10150,5 @@
       "data": "2023-11-21T22:09:28"
     }
   ],
-  "atualizado_em": "2026-12-04T14:30:40.992Z"
+  "atualizado_em": "2026-12-05T15:21:37.361Z"
 }
