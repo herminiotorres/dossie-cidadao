@@ -57,6 +57,29 @@
   },
   "proposicoes_autoria": [
     {
+      "id": 2662944,
+      "siglaTipo": "INC",
+      "numero": 1783,
+      "ano": 2026,
+      "ementa": "Solicita ao Ministério da Justiça e Segurança Pública a adoção de medidas federais de apoio ao enfrentamento da extorsão de comerciantes e provedores de internet e da expulsão de moradores por facções criminosas no interior do Ceará, com a cooperação da Polícia Federal e a criação de protocolo nacional de proteção às vítimas.",
+      "situacao": null,
+      "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662944",
+      "temas": [
+        "seguranca",
+        "tecnologia"
+      ]
+    },
+    {
+      "id": 2662814,
+      "siglaTipo": "INC",
+      "numero": 1780,
+      "ano": 2026,
+      "ementa": "Solicita ao Ministério da Integração e do Desenvolvimento Regional a adoção de medidas emergenciais de apoio ao Estado do Ceará, diante do avanço da seca que atinge todo o seu território e dos efeitos do fenômeno El Niño.",
+      "situacao": null,
+      "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662814",
+      "temas": []
+    },
+    {
       "id": 2660923,
       "siglaTipo": "RIC",
       "numero": 3102,
@@ -7586,6 +7609,11 @@
       "data": "2026-12-02T19:34:31"
     },
     {
+      "idVotacao": "2662802-8",
+      "voto": "Não",
+      "data": "2026-12-08T19:07:57"
+    },
+    {
       "idVotacao": "589982-124",
       "voto": "Sim",
       "data": "2026-03-02T22:33:52"
@@ -11351,5 +11379,5 @@
       "data": "2023-10-31T20:16:37"
     }
   ],
-  "atualizado_em": "2026-12-08T17:52:34.851Z"
+  "atualizado_em": "2026-12-09T20:14:24.497Z"
 }
