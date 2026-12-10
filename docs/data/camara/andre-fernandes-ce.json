@@ -57,6 +57,75 @@
   },
   "proposicoes_autoria": [
     {
+      "id": 2663883,
+      "siglaTipo": "RIC",
+      "numero": 3175,
+      "ano": 2026,
+      "ementa": "Requer ao Ministro de Estado do Empreendedorismo, da Microempresa e da Empresa de Pequeno Porte informações sobre os estudos de impacto da CIDE-Digital, prevista no Projeto de Lei nº 6.155, de 2026, sobre os pequenos lojistas e microempreendedores individuais do Estado do Ceará que vendem em marketplaces, como Mercado Livre e Amazon.",
+      "situacao": null,
+      "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2663883",
+      "temas": [
+        "economia"
+      ]
+    },
+    {
+      "id": 2663880,
+      "siglaTipo": "RIC",
+      "numero": 3174,
+      "ano": 2026,
+      "ementa": "Requer ao Ministro de Estado da Fazenda informações sobre os estudos de impacto da CIDE-Digital, prevista no Projeto de Lei nº 6.155, de 2026, sobre os preços pagos por consumidores e lojistas do Estado do Ceará nas compras em marketplaces, como Mercado Livre e Amazon, e sobre a arrecadação estimada.",
+      "situacao": null,
+      "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2663880",
+      "temas": []
+    },
+    {
+      "id": 2663808,
+      "siglaTipo": "INC",
+      "numero": 1797,
+      "ano": 2026,
+      "ementa": "Solicita à Polícia Federal a instauração de inquérito policial para apurar a denúncia de compra de votos com verbas da Saúde, noticiada sob o título \"Governo acena com liberação de emendas para aprovar ajuste\", com oferta de R$ 10 milhões a deputados e de R$ 30 milhões a senadores, a identificação de beneficiários e responsáveis e a destinação dos recursos, para evitar o desvio de dinheiro público.",
+      "situacao": null,
+      "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2663808",
+      "temas": [
+        "saude",
+        "seguranca"
+      ]
+    },
+    {
+      "id": 2663707,
+      "siglaTipo": "INC",
+      "numero": 1796,
+      "ano": 2026,
+      "ementa": "Solicita à Controladoria-Geral da União a apuração da denúncia de compra de votos com verbas da Saúde, noticiada sob o título \"Governo acena com liberação de emendas para aprovar ajuste\", com oferta de R$ 10 milhões a deputados e de R$ 30 milhões a senadores, a identificação dos parlamentares e dos entes beneficiados e o rastreamento da destinação final dos recursos para evitar desvios.",
+      "situacao": null,
+      "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2663707",
+      "temas": [
+        "saude"
+      ]
+    },
+    {
+      "id": 2663703,
+      "siglaTipo": "RIC",
+      "numero": 3157,
+      "ano": 2026,
+      "ementa": "Requer ao Ministro de Estado da Fazenda informações sobre o alcance do Novo Desenrola Brasil e do Desenrola 3.0 no Estado do Ceará, onde mais da metade da população adulta se encontra inadimplente, e sobre as dívidas não abrangidas pelos programas.",
+      "situacao": null,
+      "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2663703",
+      "temas": []
+    },
+    {
+      "id": 2663582,
+      "siglaTipo": "INC",
+      "numero": 1792,
+      "ano": 2026,
+      "ementa": "Solicita ao Ministério dos Transportes que promova, no âmbito de suas atribuições, a revisão das normas de fiscalização eletrônica de velocidade, com mais transparência na localização e na aferição dos equipamentos, vedação de radares ocultos e controle da aplicação das receitas de multas e dos contratos de processamento de infrações.",
+      "situacao": null,
+      "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2663582",
+      "temas": [
+        "administracao_publica"
+      ]
+    },
+    {
       "id": 2662944,
       "siglaTipo": "INC",
       "numero": 1783,
@@ -7609,6 +7678,11 @@
       "data": "2026-12-02T19:34:31"
     },
     {
+      "idVotacao": "2662639-49",
+      "voto": "Não",
+      "data": "2026-12-09T21:55:50"
+    },
+    {
       "idVotacao": "2662802-8",
       "voto": "Não",
       "data": "2026-12-08T19:07:57"
@@ -11379,5 +11453,5 @@
       "data": "2023-10-31T20:16:37"
     }
   ],
-  "atualizado_em": "2026-12-09T20:14:24.497Z"
+  "atualizado_em": "2026-12-10T22:10:07.955Z"
 }
