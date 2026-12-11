@@ -57,6 +57,26 @@
   },
   "proposicoes_autoria": [
     {
+      "id": 2664458,
+      "siglaTipo": "SIT",
+      "numero": 69,
+      "ano": 2026,
+      "ementa": "Requer do Excelentíssimo Senhor Presidente do Tribunal de Contas da União informações sobre a execução da Ferrovia Transnordestina no Ceará, o cronograma e os recursos da Fase 1 até o Porto do Pecém, o andamento do acerto de contas com a concessionária e os efeitos, sobre o trecho cearense, da retomada das obras entre Salgueiro e Suape autorizada em novembro de 2026.",
+      "situacao": null,
+      "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664458",
+      "temas": []
+    },
+    {
+      "id": 2664372,
+      "siglaTipo": "RIC",
+      "numero": 3188,
+      "ano": 2026,
+      "ementa": "Requer ao Ministro de Estado Chefe da Casa Civil da Presidência da República informações sobre quanto dos R$ 44,7 bilhões previstos pelo Novo PAC para o Ceará saiu do papel até o fim de 2026, com os valores efetivamente pagos e o prazo de conclusão de cada obra federal no Estado.",
+      "situacao": null,
+      "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664372",
+      "temas": []
+    },
+    {
       "id": 2663883,
       "siglaTipo": "RIC",
       "numero": 3175,
@@ -7078,6 +7098,16 @@
   ],
   "votos": [
     {
+      "idVotacao": "2119881-410",
+      "voto": "Não",
+      "data": "2026-12-10T23:00:43"
+    },
+    {
+      "idVotacao": "2119881-412",
+      "voto": "Não",
+      "data": "2026-12-10T23:21:19"
+    },
+    {
       "idVotacao": "2122125-115",
       "voto": "Sim",
       "data": "2026-06-16T20:03:56"
@@ -11453,5 +11483,5 @@
       "data": "2023-10-31T20:16:37"
     }
   ],
-  "atualizado_em": "2026-12-10T22:10:07.955Z"
+  "atualizado_em": "2026-12-11T23:02:06.724Z"
 }
