@@ -56,6 +56,16 @@
   },
   "proposicoes_autoria": [
     {
+      "id": 2664840,
+      "siglaTipo": "PRLP",
+      "numero": 3,
+      "ano": 0,
+      "ementa": "Revoga dispositivos das Leis nºs 9.074, de 7 de julho de 1995, 10.848, de 15 de março de 2004, e 11.488, de 15 de junho de 2007; altera e acrescenta dispositivos às 9.427, de 26 de dezembro de 1996; 10.848, de 15 de março de 2004; estabelece regra de transição para os leilões de reserva de capacidade na forma de sistemas de armazenamento de energia elétrica por baterias; e dá outras providências.",
+      "situacao": null,
+      "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664840",
+      "temas": []
+    },
+    {
       "id": 2661287,
       "siglaTipo": "PRLP",
       "numero": 2,
@@ -6000,6 +6010,51 @@
       "data": "2026-06-16T15:55:22"
     },
     {
+      "idVotacao": "2119881-419",
+      "voto": "Não",
+      "data": "2026-12-11T10:47:53"
+    },
+    {
+      "idVotacao": "2119881-422",
+      "voto": "Sim",
+      "data": "2026-12-11T10:57:07"
+    },
+    {
+      "idVotacao": "2119881-425",
+      "voto": "Não",
+      "data": "2026-12-11T11:28:26"
+    },
+    {
+      "idVotacao": "2119881-428",
+      "voto": "Sim",
+      "data": "2026-12-11T11:43:55"
+    },
+    {
+      "idVotacao": "2119881-431",
+      "voto": "Sim",
+      "data": "2026-12-11T12:02:53"
+    },
+    {
+      "idVotacao": "2119881-454",
+      "voto": "Sim",
+      "data": "2026-12-11T12:36:21"
+    },
+    {
+      "idVotacao": "2119881-457",
+      "voto": "Não",
+      "data": "2026-12-11T12:57:59"
+    },
+    {
+      "idVotacao": "2119881-459",
+      "voto": "Sim",
+      "data": "2026-12-11T13:08:52"
+    },
+    {
+      "idVotacao": "2119881-463",
+      "voto": "Sim",
+      "data": "2026-12-11T13:29:21"
+    },
+    {
       "idVotacao": "2122125-115",
       "voto": "Sim",
       "data": "2026-06-16T20:01:44"
@@ -10160,5 +10215,5 @@
       "data": "2023-11-21T22:09:28"
     }
   ],
-  "atualizado_em": "2026-12-11T23:02:07.007Z"
+  "atualizado_em": "2026-12-12T21:47:29.086Z"
 }
