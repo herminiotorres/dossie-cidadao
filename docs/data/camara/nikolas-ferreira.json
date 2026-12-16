@@ -56,6 +56,18 @@
   },
   "proposicoes_autoria": [
     {
+      "id": 2665209,
+      "siglaTipo": "PLP",
+      "numero": 348,
+      "ano": 2026,
+      "ementa": "Altera o Anexo I da Lei Complementar nº 214, de 16 de janeiro de 2025, para incluir a água mineral natural na Cesta Básica Nacional de Alimentos, reduzindo a zero as alíquotas do Imposto sobre Bens e Serviços (IBS) e da Contribuição Social sobre Bens e Serviços (CBS).",
+      "situacao": null,
+      "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2665209",
+      "temas": [
+        "economia"
+      ]
+    },
+    {
       "id": 2660910,
       "siglaTipo": "REQ",
       "numero": 4581,
@@ -23704,5 +23716,5 @@
       "data": "2023-10-31T20:14:00"
     }
   ],
-  "atualizado_em": "2026-12-15T00:57:50.668Z"
+  "atualizado_em": "2026-12-16T02:01:45.955Z"
 }

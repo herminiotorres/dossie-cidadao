@@ -57,6 +57,30 @@
   },
   "proposicoes_autoria": [
     {
+      "id": 2665209,
+      "siglaTipo": "PLP",
+      "numero": 348,
+      "ano": 2026,
+      "ementa": "Altera o Anexo I da Lei Complementar nº 214, de 16 de janeiro de 2025, para incluir a água mineral natural na Cesta Básica Nacional de Alimentos, reduzindo a zero as alíquotas do Imposto sobre Bens e Serviços (IBS) e da Contribuição Social sobre Bens e Serviços (CBS).",
+      "situacao": null,
+      "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2665209",
+      "temas": [
+        "economia"
+      ]
+    },
+    {
+      "id": 2665097,
+      "siglaTipo": "INC",
+      "numero": 1825,
+      "ano": 2026,
+      "ementa": "Requer ao Procurador-Geral da República que o Ministério Público Federal, com distribuição à Procuradoria da República no Ceará, instaure inquérito civil para apurar e acompanhar os preços da água mineral natural a partir de 1º de janeiro de 2027, quando o produto, que antes não era tributado, passa a pagar 10,5% de CBS e IBS, e adote as medidas extrajudiciais e judiciais de defesa do consumidor, inclusive ação civil pública, contra aumento abusivo ou repasse acima do tributo.",
+      "situacao": null,
+      "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2665097",
+      "temas": [
+        "economia"
+      ]
+    },
+    {
       "id": 2664458,
       "siglaTipo": "SIT",
       "numero": 69,
@@ -11523,5 +11547,5 @@
       "data": "2023-10-31T20:16:37"
     }
   ],
-  "atualizado_em": "2026-12-15T00:57:50.923Z"
+  "atualizado_em": "2026-12-16T02:01:46.293Z"
 }
