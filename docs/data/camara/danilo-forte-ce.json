@@ -56,6 +56,38 @@
   },
   "proposicoes_autoria": [
     {
+      "id": 2665670,
+      "siglaTipo": "PRLP",
+      "numero": 5,
+      "ano": 0,
+      "ementa": "Revoga dispositivos das Leis nºs 9.074, de 7 de julho de 1995, 10.848, de 15 de março de 2004, e 11.488, de 15 de junho de 2007; altera e acrescenta dispositivos às 9.427, de 26 de dezembro de 1996; 10.848, de 15 de março de 2004; estabelece regra de transição para os leilões de reserva de capacidade na forma de sistemas de armazenamento de energia elétrica por baterias; e dá outras providências.",
+      "situacao": null,
+      "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2665670",
+      "temas": []
+    },
+    {
+      "id": 2665442,
+      "siglaTipo": "PEC",
+      "numero": 28,
+      "ano": 2026,
+      "ementa": "Altera os artigos 206, 208 e 214 da Constituição Federal, para tornar obrigatória a formação técnica integrada ao ensino médio.",
+      "situacao": null,
+      "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2665442",
+      "temas": [
+        "educacao"
+      ]
+    },
+    {
+      "id": 2665258,
+      "siglaTipo": "PRLP",
+      "numero": 4,
+      "ano": 0,
+      "ementa": "Revoga dispositivos das Leis nºs 9.074, de 7 de julho de 1995, 10.848, de 15 de março de 2004, e 11.488, de 15 de junho de 2007; altera e acrescenta dispositivos às 9.427, de 26 de dezembro de 1996; 10.848, de 15 de março de 2004; estabelece regra de transição para os leilões de reserva de capacidade na forma de sistemas de armazenamento de energia elétrica por baterias; e dá outras providências.",
+      "situacao": null,
+      "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2665258",
+      "temas": []
+    },
+    {
       "id": 2664840,
       "siglaTipo": "PRLP",
       "numero": 3,
@@ -6495,6 +6527,11 @@
       "data": "2026-04-29T18:06:27"
     },
     {
+      "idVotacao": "2617268-38",
+      "voto": "Sim",
+      "data": "2026-12-15T21:20:43"
+    },
+    {
       "idVotacao": "2618104-8",
       "voto": "Sim",
       "data": "2026-04-28T20:30:28"
@@ -6570,6 +6607,11 @@
       "data": "2026-09-02T11:38:15"
     },
     {
+      "idVotacao": "2647154-30",
+      "voto": "Sim",
+      "data": "2026-12-15T20:32:48"
+    },
+    {
       "idVotacao": "2655570-30",
       "voto": "Não",
       "data": "2026-11-23T20:29:50"
@@ -6613,6 +6655,16 @@
       "idVotacao": "2659669-7",
       "voto": "Sim",
       "data": "2026-12-02T19:16:34"
+    },
+    {
+      "idVotacao": "2660024-26",
+      "voto": "Sim",
+      "data": "2026-12-15T19:46:46"
+    },
+    {
+      "idVotacao": "2660024-29",
+      "voto": "Não",
+      "data": "2026-12-15T20:05:03"
     },
     {
       "idVotacao": "2661311-7",
@@ -10215,5 +10267,5 @@
       "data": "2023-11-21T22:09:28"
     }
   ],
-  "atualizado_em": "2026-12-16T02:01:46.561Z"
+  "atualizado_em": "2026-12-16T16:51:49.346Z"
 }

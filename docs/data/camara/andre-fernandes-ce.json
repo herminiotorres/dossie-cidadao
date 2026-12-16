@@ -51,7 +51,7 @@
     "links": [
       {
         "rel": "self",
-        "href": "https://dadosabertos.camara.leg.br/api/v2/deputados/220657"
+        "href": "https://dadosabertos.camara.leg.br/api/v2/deputados/220657?formato=json"
       }
     ]
   },
@@ -7647,6 +7647,11 @@
       "data": "2026-04-29T18:06:23"
     },
     {
+      "idVotacao": "2617268-38",
+      "voto": "Sim",
+      "data": "2026-12-15T21:22:33"
+    },
+    {
       "idVotacao": "2618104-8",
       "voto": "Sim",
       "data": "2026-04-28T20:33:15"
@@ -7712,6 +7717,11 @@
       "data": "2026-09-02T11:44:06"
     },
     {
+      "idVotacao": "2647154-30",
+      "voto": "Não",
+      "data": "2026-12-15T20:32:00"
+    },
+    {
       "idVotacao": "2655570-30",
       "voto": "Sim",
       "data": "2026-11-23T20:32:19"
@@ -7765,6 +7775,16 @@
       "idVotacao": "2659669-7",
       "voto": "Não",
       "data": "2026-12-02T19:17:10"
+    },
+    {
+      "idVotacao": "2660024-26",
+      "voto": "Não",
+      "data": "2026-12-15T19:49:00"
+    },
+    {
+      "idVotacao": "2660024-29",
+      "voto": "Sim",
+      "data": "2026-12-15T20:07:23"
     },
     {
       "idVotacao": "2661311-7",
@@ -11547,5 +11567,5 @@
       "data": "2023-10-31T20:16:37"
     }
   ],
-  "atualizado_em": "2026-12-16T02:01:46.293Z"
+  "atualizado_em": "2026-12-16T16:51:49.098Z"
 }

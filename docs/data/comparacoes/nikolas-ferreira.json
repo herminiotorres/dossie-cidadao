@@ -4,26 +4,26 @@
   "cargo": "Deputado Federal",
   "status": "ok",
   "total_promessas": 0,
-  "total_proposicoes_autoria": 1705,
+  "total_proposicoes_autoria": 1709,
   "temas": {
     "convergente": [],
     "sem_atuacao_encontrada": [],
     "atuacao_fora_das_promessas": [
+      "seguranca",
+      "direitos_humanos",
+      "educacao",
       "economia",
       "saude",
       "administracao_publica",
-      "educacao",
-      "seguranca",
       "trabalho_previdencia",
       "infraestrutura",
       "tecnologia",
-      "direitos_humanos",
       "meio_ambiente"
     ]
   },
   "resumo_votos": {
-    "total_votos_registrados": 1132
+    "total_votos_registrados": 1137
   },
   "metodologia_versao": "1.0-cruzamento-por-tema",
-  "gerado_em": "2026-12-16T02:01:58.019Z"
+  "gerado_em": "2026-12-16T16:51:55.031Z"
 }

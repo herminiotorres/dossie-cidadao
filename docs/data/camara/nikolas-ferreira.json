@@ -56,6 +56,54 @@
   },
   "proposicoes_autoria": [
     {
+      "id": 2665471,
+      "siglaTipo": "RIC",
+      "numero": 3256,
+      "ano": 2026,
+      "ementa": "Solicita informações ao Ministro de Estado da  Segurança Pública acerca dos Certificados de Registro de Arma de Fogo (CRAF) de colecionadores, atiradores desportivos e caçadores excepcionais (CACs) fixados pelo Decreto nº 11.615/2023.",
+      "situacao": null,
+      "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2665471",
+      "temas": [
+        "seguranca"
+      ]
+    },
+    {
+      "id": 2665470,
+      "siglaTipo": "INC",
+      "numero": 1827,
+      "ano": 2026,
+      "ementa": "Sugere ao Ministério da Segurança Pública providências para a prorrogação dos prazos de validade dos Certificados de Registro de Arma de Fogo (CRAF) de colecionadores, atiradores desportivos e caçadores excepcionais (CACs).",
+      "situacao": null,
+      "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2665470",
+      "temas": [
+        "seguranca"
+      ]
+    },
+    {
+      "id": 2665343,
+      "siglaTipo": "RIC",
+      "numero": 3255,
+      "ano": 2026,
+      "ementa": "Solicita informações ao Ministro de Estado da Agricultura e Pecuária acerca da criação de comitê permanente para promover a “equidade de gênero” no agronegócio e executar o Plano Nacional de Mulheres do Agro.",
+      "situacao": null,
+      "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2665343",
+      "temas": [
+        "direitos_humanos"
+      ]
+    },
+    {
+      "id": 2665341,
+      "siglaTipo": "RIC",
+      "numero": 3254,
+      "ano": 2026,
+      "ementa": "Solicita informações ao Ministro de Estado do Turismo acerca do repasse de R$ 12 milhões da Embratur às escolas de samba do Grupo Especial do Rio de Janeiro para o Carnaval de 2027.",
+      "situacao": null,
+      "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2665341",
+      "temas": [
+        "educacao"
+      ]
+    },
+    {
       "id": 2665209,
       "siglaTipo": "PLP",
       "numero": 348,
@@ -18731,6 +18779,11 @@
       "data": "2026-04-29T18:00:50"
     },
     {
+      "idVotacao": "2617268-38",
+      "voto": "Sim",
+      "data": "2026-12-15T21:22:07"
+    },
+    {
       "idVotacao": "2618177-71",
       "voto": "Não",
       "data": "2026-08-12T17:44:09"
@@ -18801,6 +18854,11 @@
       "data": "2026-09-02T11:42:54"
     },
     {
+      "idVotacao": "2647154-30",
+      "voto": "Não",
+      "data": "2026-12-15T20:31:15"
+    },
+    {
       "idVotacao": "2655570-30",
       "voto": "Sim",
       "data": "2026-11-23T20:31:18"
@@ -18846,6 +18904,16 @@
       "data": "2026-12-02T19:17:40"
     },
     {
+      "idVotacao": "2660024-26",
+      "voto": "Não",
+      "data": "2026-12-15T19:49:29"
+    },
+    {
+      "idVotacao": "2660024-29",
+      "voto": "Não",
+      "data": "2026-12-15T20:10:49"
+    },
+    {
       "idVotacao": "2661311-7",
       "voto": "Sim",
       "data": "2026-12-02T19:33:22"
@@ -18859,6 +18927,11 @@
       "idVotacao": "2662802-8",
       "voto": "Não",
       "data": "2026-12-08T19:17:33"
+    },
+    {
+      "idVotacao": "578904-79",
+      "voto": "Não",
+      "data": "2026-12-15T16:24:33"
     },
     {
       "idVotacao": "589982-103",
@@ -23716,5 +23789,5 @@
       "data": "2023-10-31T20:14:00"
     }
   ],
-  "atualizado_em": "2026-12-16T02:01:45.955Z"
+  "atualizado_em": "2026-12-16T16:51:48.803Z"
 }
