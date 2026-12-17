@@ -56,6 +56,36 @@
   },
   "proposicoes_autoria": [
     {
+      "id": 2667025,
+      "siglaTipo": "SBT",
+      "numero": 1,
+      "ano": 0,
+      "ementa": "Revoga dispositivos das Leis nºs 9.074, de 7 de julho de 1995, 10.848, de 15 de março de 2004, e 11.488, de 15 de junho de 2007; altera e acrescenta dispositivos às 9.427, de 26 de dezembro de 1996; 10.848, de 15 de março de 2004; estabelece regra de transição para os leilões de reserva de capacidade na forma de sistemas de armazenamento de energia elétrica por baterias; e dá outras providências.",
+      "situacao": null,
+      "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2667025",
+      "temas": []
+    },
+    {
+      "id": 2667022,
+      "siglaTipo": "PRLE",
+      "numero": 1,
+      "ano": 0,
+      "ementa": "Revoga dispositivo da Lei nº 10.848, de 15 de março de 2004.",
+      "situacao": null,
+      "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2667022",
+      "temas": []
+    },
+    {
+      "id": 2666306,
+      "siglaTipo": "RPD",
+      "numero": 5,
+      "ano": 0,
+      "ementa": "Requerimento de Inclusão de Matéria na Ordem do Dia para Apreciação Imediata - PL 474/2019",
+      "situacao": null,
+      "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2666306",
+      "temas": []
+    },
+    {
       "id": 2665670,
       "siglaTipo": "PRLP",
       "numero": 5,
@@ -6142,6 +6172,16 @@
       "data": "2026-04-22T22:28:36"
     },
     {
+      "idVotacao": "2234260-206",
+      "voto": "Não",
+      "data": "2026-12-16T14:30:25"
+    },
+    {
+      "idVotacao": "2234260-208",
+      "voto": "Sim",
+      "data": "2026-12-16T14:41:49"
+    },
+    {
       "idVotacao": "2236186-60",
       "voto": "Sim",
       "data": "2026-10-14T20:30:08"
@@ -6597,6 +6637,11 @@
       "data": "2026-07-14T17:49:32"
     },
     {
+      "idVotacao": "2639692-58",
+      "voto": "Não",
+      "data": "2026-12-16T21:41:11"
+    },
+    {
       "idVotacao": "2643915-8",
       "voto": "Sim",
       "data": "2026-09-01T17:51:28"
@@ -6685,6 +6730,11 @@
       "idVotacao": "589982-103",
       "voto": "Não",
       "data": "2026-03-02T21:36:55"
+    },
+    {
+      "idVotacao": "749470-479",
+      "voto": "Sim",
+      "data": "2026-12-17T00:05:04"
     },
     {
       "idVotacao": "947810-85",
@@ -10267,5 +10317,5 @@
       "data": "2023-11-21T22:09:28"
     }
   ],
-  "atualizado_em": "2026-12-16T16:51:49.346Z"
+  "atualizado_em": "2026-12-17T12:38:12.069Z"
 }
