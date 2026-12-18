@@ -56,6 +56,16 @@
   },
   "proposicoes_autoria": [
     {
+      "id": 2667443,
+      "siglaTipo": "RDF",
+      "numero": 1,
+      "ano": 0,
+      "ementa": "Redação Final ao PL 3716/2026",
+      "situacao": null,
+      "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2667443",
+      "temas": []
+    },
+    {
       "id": 2667025,
       "siglaTipo": "SBT",
       "numero": 1,
@@ -10317,5 +10327,5 @@
       "data": "2023-11-21T22:09:28"
     }
   ],
-  "atualizado_em": "2026-12-17T12:38:12.069Z"
+  "atualizado_em": "2026-12-18T12:13:23.378Z"
 }
