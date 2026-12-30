@@ -4,15 +4,15 @@
   "cargo": "Senador",
   "status": "ok",
   "total_promessas": 0,
-  "total_proposicoes_autoria": 281,
+  "total_proposicoes_autoria": 0,
   "temas": {
     "convergente": [],
     "sem_atuacao_encontrada": [],
     "atuacao_fora_das_promessas": []
   },
   "resumo_votos": {
-    "total_votos_registrados": 1117
+    "total_votos_registrados": 0
   },
   "metodologia_versao": "1.0-cruzamento-por-tema",
-  "gerado_em": "2026-12-29T14:44:01.939Z"
+  "gerado_em": "2026-12-30T13:59:26.633Z"
 }
