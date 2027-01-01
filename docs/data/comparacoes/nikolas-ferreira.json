@@ -4,7 +4,7 @@
   "cargo": "Deputado Federal",
   "status": "ok",
   "total_promessas": 0,
-  "total_proposicoes_autoria": 1709,
+  "total_proposicoes_autoria": 1279,
   "temas": {
     "convergente": [],
     "sem_atuacao_encontrada": [],
@@ -22,8 +22,8 @@
     ]
   },
   "resumo_votos": {
-    "total_votos_registrados": 1144
+    "total_votos_registrados": 884
   },
   "metodologia_versao": "1.0-cruzamento-por-tema",
-  "gerado_em": "2026-12-31T14:03:43.130Z"
+  "gerado_em": "2027-01-01T14:42:28.643Z"
 }
